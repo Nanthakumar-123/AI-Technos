@@ -1,0 +1,121 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container-fluid{
+    margin-bottom: 20px;
+    margin-left: 20px;
+
+}
+.container-fluid h1{
+    padding-top: 30px;
+    font-size: 30px;
+}
+.navbar a{
+    padding: 30px 60px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.name{
+    position: fixed;
+    top: 0;
+    right: 0; 
+    width: 100%;
+}
+
+.about{
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.about h1{
+    margin-top: 200px;
+    font-size: 40px;
+    color:  #0b6a62;
+}
+.about p{
+    text-align: justify;
+    font-size: large;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+.abouts{
+    margin-top: 50px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.abouts h1{
+    font-size: 40px;
+    color:  #0b6a62;
+}
+.abouts p{
+    text-align: justify;
+    font-size: large;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+.uni{
+    margin: 50px 480px;
+}
+.ttt{
+    display: flex;
+    margin-top: 100px;
+    justify-content: space-around;
+    
+}
+
+.team{
+    margin-top: 50px;
+    text-align: center;
+    color:  #0b6a62;
+}
+.ppp img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    
+}
+.ppp{
+    display: flex;
+    text-align: center;
+    margin-top: 50px;
+    justify-content: space-around;
+    
+}
+.ppp h3{
+    color:  #0b6a62;
+}
+.ppp i{
+    color:  #0b6a62;
+}
+
+.cards{
+    border: solid 1px;
+    box-shadow: 4px 4px 10px black;
+    border-style: none;
+    padding: 20px;
+    border-radius: 20px;
+}
+.footer{
+    margin-top: 100px;
+}
+.boo{
+    background-color:  rgb(35, 35, 51);
+    color: white;
+    padding-left: 500px;
+    padding-bottom: 60px;
+    word-spacing: 3px;
+}
+.four{
+    padding-top: 20px;
+    padding-left: 610px;
+    padding-bottom: 20px;
+    background-color: rgb(35, 35, 51);
+}
+.four i{
+    padding-right: 10px;
+    color: white;
+}

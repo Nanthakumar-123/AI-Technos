@@ -1,0 +1,71 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.container-fluid{
+    margin-bottom: 20px;
+    margin-left: 20px;
+
+}
+.container-fluid h1{
+    padding-top: 30px;
+    font-size: 30px;
+}
+.navbar a{
+    padding: 30px 60px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.name{
+    position: fixed;
+    top: 0;
+    right: 0; 
+    width: 100%;
+}
+.one{
+    margin-top: 140px;
+    padding: 50px 530px;
+    color: white;
+    background-image: url(/images/img1.png);
+}
+.ccc{
+    text-align: center;
+    margin: 50px 100px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+}
+.cards{
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+}
+.cards button{
+    background-color:  #0b6a62;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: none;
+}
+.cards-header{
+    color: #0b6a62;
+    font-size: larger;
+}
+
+.boo{
+    background-color:  rgb(35, 35, 51);
+    color: white;
+    padding-left: 500px;
+    padding-bottom: 60px;
+    word-spacing: 3px;
+}
+.four{
+    padding-top: 20px;
+    padding-left: 610px;
+    padding-bottom: 20px;
+    background-color: rgb(35, 35, 51);
+}
+.four i{
+    padding-right: 10px;
+    color: white;
+}
